@@ -8,7 +8,7 @@ I want to understand where time and memory go, what breaks under load, and how t
 
 I also paint, take photographs, and make procedural art. Writing and creative coding give me other ways to explore the same curiosity.
 
-[Website](https://wildchaser1703.github.io/) · [Writing](https://wildchaser1703.github.io/writing/) · [Art](https://wildchaser1703.github.io/art/)
+[Website](https://wildchaser1703.github.io/) · [Writing](https://wildchaser1703.github.io/writing/) · [Art](https://wildchaser1703.github.io/art/) · [Buy me a coffee](https://buymeacoffee.com/toshalim)
 
 ## Selected projects
 
@@ -21,6 +21,18 @@ I also paint, take photographs, and make procedural art. Writing and creative co
 | [IntelliQuery](https://wildchaser1703.github.io/projects/intelliquery/) | Image/question feature fusion and evaluation that keeps questions about the same image in one partition. |
 
 These are prototypes and research baselines. Each case study links to the reviewed code and explains what has — and hasn’t — been verified.
+
+## Recent open-source PRs
+
+Recent work across AI infrastructure, observability, and database tooling:
+
+| PR | Contribution |
+| --- | --- |
+| [Semantic Router #9155](https://github.com/vllm-project/semantic-router/pull/9155) | Keep Insights session selection scoped to the active harness ID, including when Refresh is used. |
+| [Semantic Router #9130](https://github.com/vllm-project/semantic-router/pull/9130) | Add Inkling 2 Mini to the model catalog with DeepInfra routing and five sourced evaluation records. |
+| [Semantic Router #9140](https://github.com/vllm-project/semantic-router/pull/9140) | Add ERNIE 5.5 Flash Preview with vLLM routing and sourced evaluation results. |
+| [OpenTelemetry Collector Contrib #54537](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54537) | Remove unchecked type assertions from failover construction while preserving the public API. |
+| [GreptimeDB #11324](https://github.com/GreptimeTeam/greptimedb/pull/11324) | Report target-schema differences during `import-v2 --dry-run`. |
 
 ## Beyond the code
 
