@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">Most of the work lives below the sentence</title>
+  <desc id="desc">A quiet, editorial systems diagram: tool calls, routing, retrieval, memory, and traces connected by flowing paths.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10282a"/>
+      <stop offset="1" stop-color="#172d32"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#df795c"/>
+      <stop offset="1" stop-color="#bd624d"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#d9e0d1" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="380" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="380" rx="18" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="378" rx="17" fill="none" stroke="#e4d6b6" stroke-opacity=".22"/>
+
+  <circle cx="72" cy="72" r="5" fill="#ec8b68"/>
+  <text x="91" y="77" fill="#d9d7c9" font-family="Arial, sans-serif" font-size="13" letter-spacing="3">SYSTEMS · ML · ART</text>
+  <text x="68" y="167" fill="#f4ead8" font-family="Georgia, 'Times New Roman', serif" font-size="51">Most of the work</text>
+  <text x="68" y="225" fill="#ee9876" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-style="italic">lives below the sentence.</text>
+  <path d="M70 264H511" stroke="#e4d6b6" stroke-opacity=".3"/>
+  <text x="70" y="295" fill="#bcc8b8" font-family="Arial, sans-serif" font-size="12" letter-spacing="2">TOOL USE  /  RETRIEVAL  /  MEMORY  /  FAILURE</text>
+
+  <g fill="none" stroke="#ecd9b4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
+    <path d="M624 190C658 190 662 112 705 112"/>
+    <path d="M624 190H705"/>
+    <path d="M624 190C658 190 662 268 705 268"/>
+    <path d="M817 112C858 112 846 190 883 190"/>
+    <path d="M817 190H883"/>
+    <path d="M817 268C858 268 846 190 883 190"/>
+    <path d="M883 190C914 190 915 150 952 150"/>
+    <path d="M883 190C914 190 915 235 952 235"/>
+    <path d="M1062 150C1098 150 1092 190 1135 190"/>
+    <path d="M1072 235C1102 235 1097 190 1135 190"/>
+    <path d="M1135 190H1162"/>
+  </g>
+
+  <g fill="#f0c27b">
+    <circle cx="624" cy="190" r="5"/>
+    <circle cx="883" cy="190" r="6"/>
+    <circle cx="1135" cy="190" r="5"/>
+    <circle cx="1162" cy="190" r="4"/>
+  </g>
+
+  <g transform="rotate(-3 761 112)">
+    <rect x="705" y="86" width="112" height="53" rx="3" fill="url(#fold)"/>
+    <path d="M705 127H817" stroke="#813f37" stroke-opacity=".4"/>
+    <circle cx="729" cy="112" r="7" fill="none" stroke="#143033" stroke-width="2"/>
+    <path d="M735 112H754M746 106V118M753 106V118" stroke="#143033" stroke-width="2" stroke-linecap="round"/>
+    <text x="766" y="116" fill="#143033" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">TOOLS</text>
+  </g>
+
+  <g>
+    <rect x="705" y="164" width="112" height="53" rx="3" fill="#e7b765"/>
+    <path d="M722 180H753M722 190H746M722 200H758" stroke="#203739" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="760" cy="180" r="3" fill="#203739"/>
+    <circle cx="753" cy="190" r="3" fill="#203739"/>
+    <circle cx="765" cy="200" r="3" fill="#203739"/>
+    <text x="775" y="193" fill="#203739" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1">ROUTE</text>
+  </g>
+
+  <g transform="rotate(3 761 268)">
+    <rect x="705" y="242" width="112" height="53" rx="3" fill="#a9c5a5"/>
+    <path d="M725 258L739 272L753 258M739 272L733 282M739 272L747 282" fill="none" stroke="#203739" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="761" y="273" fill="#203739" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing=".8">RETRIEVE</text>
+  </g>
+
+  <g transform="rotate(-2 1007 150)">
+    <rect x="952" y="126" width="110" height="49" rx="3" fill="#ead9b5"/>
+    <path d="M977 150C977 141 984 135 992 135S1007 141 1007 150S1000 165 992 165S977 159 977 150ZM1003 161L1014 170" fill="none" stroke="#24383a" stroke-width="3" stroke-linecap="round"/>
+    <text x="1020" y="153" fill="#24383a" font-family="Arial, sans-serif" font-size="8" font-weight="700" letter-spacing=".8">TRACE</text>
+  </g>
+
+  <g transform="rotate(2 1007 235)">
+    <rect x="952" y="211" width="120" height="49" rx="3" fill="#bfd0ae"/>
+    <path d="M971 224H1003V231H971ZM971 235H1003V242H971ZM971 246H1003V253H971Z" fill="#415c51"/>
+    <circle cx="996" cy="227.5" r="2" fill="#e7b765"/>
+    <circle cx="996" cy="238.5" r="2" fill="#e7b765"/>
+    <circle cx="996" cy="249.5" r="2" fill="#e7b765"/>
+    <text x="1011" y="240" fill="#24383a" font-family="Arial, sans-serif" font-size="8" font-weight="700" letter-spacing=".7">MEMORY</text>
+  </g>
+
+  <g fill="none" stroke-width="2">
+    <path d="M610 337C716 303 790 362 893 329S1075 311 1190 339" stroke="#e5a16f" stroke-opacity=".65"/>
+    <path d="M610 350C725 316 790 374 906 343S1082 326 1190 351" stroke="#a9c5a5" stroke-opacity=".55"/>
+    <path d="M610 363C726 331 809 385 923 357S1092 343 1190 366" stroke="#e7b765" stroke-opacity=".42"/>
+  </g>
+</svg>
