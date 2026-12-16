@@ -16,19 +16,20 @@
 
 ## Selected work
 
-- **[Agentic Insight Analyst](https://wildchaser1703.github.io/projects/agentic-insight-analyst/)** — Bounded tool use, working memory, and explicit failure handling in a feedback-analysis agent.
-- **[Documentation RAG Pipeline](https://wildchaser1703.github.io/projects/production-rag-system/)** — Persistent retrieval, source-linked answers, and knowing when to abstain.
-- **[Retail Demand Forecasting](https://wildchaser1703.github.io/projects/retail-demand-forecasting-system/)** — Past-only features, recursive forecasts, and fair comparisons against simple baselines.
+**LLM systems**
 
-<details>
-<summary>More ML research</summary>
+- **[Inference Gate](https://wildchaser1703.github.io/projects/inference-gate/)** — Token-budgeted inference admission compared with fixed concurrency under controlled workloads.
+- **[Durable Tool Runs](https://wildchaser1703.github.io/projects/durable-tool-runs/)** — Recover tool execution across worker crashes and uncertain external effects.
+- **[Agentic Insight Analyst](https://wildchaser1703.github.io/projects/agentic-insight-analyst/)** — Bounded tools, working memory, and explicit failure reporting for feedback analysis.
+- **[Documentation RAG Pipeline](https://wildchaser1703.github.io/projects/production-rag-system/)** — Persistent retrieval, source-linked answers, and explicit abstention.
 
-- [Depth Estimation & Segmentation](https://wildchaser1703.github.io/projects/depth-estimation/) — Shared representations for paired-image depth and segmentation.
-- [IntelliQuery](https://wildchaser1703.github.io/projects/intelliquery/) — Image/question feature fusion with evaluation that keeps questions about the same image in one partition.
+**Machine learning**
 
-These are prototypes and research baselines. Each case study explains what has — and hasn’t — been verified.
+- **[Retail Demand Forecasting](https://wildchaser1703.github.io/projects/retail-demand-forecasting-system/)** — Leakage-tested forecasts and fair comparisons against simple baselines.
+- **[Depth Estimation & Segmentation](https://wildchaser1703.github.io/projects/depth-estimation/)** — A TensorNet-based study of shared representations for paired-image depth and segmentation.
+- **[IntelliQuery: Visual Question Answering](https://wildchaser1703.github.io/projects/intelliquery/)** — Image/question feature fusion with image-disjoint evaluation.
 
-</details>
+The full case studies, source links, evidence, and limitations are on my [personal website](https://wildchaser1703.github.io/projects/).
 
 ## Recent open-source work
 
