@@ -45,7 +45,7 @@ The full case studies, source links, evidence, and limitations are on my [person
 
 **Database tooling — GreptimeDB**
 
-- [#11324](https://github.com/GreptimeTeam/greptimedb/pull/11324) Report target-schema differences during `import-v2 --dry-run`.
+- [#11324](https://github.com/GreptimeTeam/greptimedb/pull/11324) Report target-schema differences during `import-v2 --dry-run` — merged December 18, 2026.
 
 ## Outside the terminal
 
